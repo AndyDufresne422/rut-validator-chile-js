@@ -1,0 +1,26 @@
+{
+  "name": "rut-validator-chile-js",
+  "version": "0.1.0",
+  "description": "Validate and format a Chilean RUT/RUN with the modulo 11 check digit, including the K case.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "rut": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "rut",
+    "run",
+    "chile",
+    "id-verification",
+    "kyc",
+    "validation",
+    "modulo-11"
+  ],
+  "license": "MIT"
+}
